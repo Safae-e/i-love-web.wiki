@@ -46,4 +46,4 @@
 
 24.Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina - 2pnt  
 
-25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API - 
+25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API - 1pnt
