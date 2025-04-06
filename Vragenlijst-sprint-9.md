@@ -32,11 +32,11 @@
 
 17.Ik heb een strategie voor debuggen in Liquid - 1pnt
 
-18.Ik kan data fetchen uit een REST API - 
+18.Ik kan data fetchen uit een REST API - 2pnt
 
 19.Ik snap het verschil tussen HTTP requests van de methodes GET en POST - 2pnt
 
-20.Ik kan data uit eenREST API filteren of sorteren - 2pnt 
+20.Ik kan data uit eenREST API filteren of sorteren - 3pnt [code](https://github.com/Safae-e/the-web-is-for-everyone-interactive-functionality/blob/81a3735d4b83f0adc410aa3a83bdf8214d2e17cd/server.js#L43C3-L44C5)
 
 21.Ik snap wat het async keyword doet in JavaScript code - 1pnt
 
@@ -45,4 +45,5 @@
 23.Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten - 3pnt
 
 24.Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina - 2pnt  
-25.Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API
+
+25.Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API - 
